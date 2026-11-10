@@ -18,7 +18,6 @@ import {
   Zap,
   Scale,
   ShieldCheck,
-  Sparkles,
 } from 'lucide-react';
 
 const GithubIcon = () => (
@@ -326,7 +325,6 @@ export function About() {
       <div className="rounded-2xl p-6 sm:p-8 glass glass--strong border border-brand-200/70 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2 text-center md:text-left">
           <div className="flex items-center justify-center md:justify-start gap-2">
-            <Sparkles className="w-4 h-4 text-emerald-600" />
             <span className="text-xs font-semibold uppercase tracking-wider text-brand-500">Author & Maintainer</span>
           </div>
           <h3 className="text-xl sm:text-2xl font-bold text-brand-950">Designed & Developed by Paras Tirthe</h3>
