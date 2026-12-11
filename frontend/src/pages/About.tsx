@@ -325,20 +325,28 @@ export function About() {
       <div className="rounded-2xl p-6 sm:p-8 glass glass--strong border border-brand-200/70 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2 text-center md:text-left">
           <div className="flex items-center justify-center md:justify-start gap-2">
-            <span className="text-xs font-semibold uppercase tracking-wider text-brand-500">Author & Maintainer</span>
+            <span className="text-xs font-semibold uppercase tracking-wider text-brand-500">Authors & Maintainers</span>
           </div>
-          <h3 className="text-xl sm:text-2xl font-bold text-brand-950">Designed & Developed by Paras Tirthe</h3>
+          <h3 className="text-xl sm:text-2xl font-bold text-brand-950">Designed & Developed by Paras Tirthe & Abhiraj Mangire</h3>
           <p className="text-xs sm:text-sm text-brand-600 max-w-lg">
             </p>
         </div>
 
-        <div className="flex flex-wrap items-center justify-center gap-3 shrink-0">
+        <div className="flex flex-wrap items-center justify-center md:justify-end gap-3">
           <a
             href="mailto:teerthenandan@gmail.com"
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-brand-700 text-white hover:bg-brand-800 transition-colors shadow-sm"
           >
             <Mail className="w-4 h-4" />
             <span>teerthenandan@gmail.com</span>
+          </a>
+
+          <a
+            href="mailto:Abhirajmangire@gmail.com"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-brand-700 text-white hover:bg-brand-800 transition-colors shadow-sm"
+          >
+            <Mail className="w-4 h-4" />
+            <span>Abhirajmangire@gmail.com</span>
           </a>
 
           <a
